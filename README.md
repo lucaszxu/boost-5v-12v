@@ -39,10 +39,11 @@ Calculations are listed under "Calculations," below
 - All vias are tented (1B Altium)
 - Traces for current carrying traces (+5V, +12V, SW) are 0.5mm wide. Feedback and signal traces are 0.25mm wide.
 - GND pours directly connect to all vias and use thermal reliefs for pads
+- Layout done from scratch following the datasheet's general layout guidelines
 
 ## Calculations
 
-- Formulas are from the TI datasheet
+Formulas are from the TI datasheet
 
 Chose **R2** = 100k off of datasheet guideline R2 < 200k\
 To find **R1**: Vout = 1.233V * (1 + R1/R2) --> R1 = (12V/1.233V - 1) × 100k = 873k ≈ 866k (standard resistor value)
