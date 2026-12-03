@@ -3,7 +3,7 @@
 Small boost converter board using the TI TPS61040. Steps 5V up to ~11.9V at up to ~50 mA.
 
 ![Layout](docs/layout-2d.png)
- \
+<br>
 ![3D render](docs/render-3d.png)
 
 Schematic: [docs/schematic.pdf](docs/schematic.pdf)
@@ -45,18 +45,18 @@ Calculations are listed under "Calculations," below
 ## Calculations
 
 Chose **R2** = 100k off of datasheet guideline R2 < 200k\
-To find **R1**: Vout = 1.233V * (1 + R1/R2) --> R1 = (12V/1.233V - 1) × 100k = 873k ≈ 866k (standard resistor value)\
+To find **R1**: Vout = 1.233V * (1 + R1/R2) --> R1 = (12V/1.233V - 1) × 100k = 873k ≈ 866k (standard resistor value)
 
 **Inductor, L1:** 10 µH shielded (Isat 920 mA), as recommended by datasheet\
-Ipeak = 400 mA + Vin/L × 100ns = 400 mA + (5V × 100ns)/10µH = 450 mA\
+Ipeak = 400 mA + Vin/L × 100ns = 400 mA + (5V × 100ns)/10µH = 450 mA
 
 **Switching frequency:** ≈ 650 kHz max, ≈ 360 kHz at 50 mA\
 max: fsmax = Vin × (Vout - Vin)/(Ipeak × L × Vout) = 648 kHz\
-nominal at 50 mA: fs(Iload) = 1 × Iload × (Vout - Vin + Vd)/(Ipeak^2 × L) = 2 × 50mA × (12V - 5V + 0.3V)/((450mA)^2 * 10µH) = 360 kHz\
+nominal at 50 mA: fs(Iload) = 1 × Iload × (Vout - Vin + Vd)/(Ipeak^2 × L) = 2 × 50mA × (12V - 5V + 0.3V)/((450mA)^2 * 10µH) = 360 kHz
 
-**Max load:** Iload(max) = η × Ipeak × Vin / (2 × Vout) = 0.8 × 0.45A × 5V / (2 × 12V) = 75 mA\
+**Max load:** Iload(max) = η × Ipeak × Vin / (2 × Vout) = 0.8 × 0.45A × 5V / (2 × 12V) = 75 mA
 
-**CFF (aka C3):** 1 / (2π × fs/20 × R1) = 1 / (2π × 360kHz/20 × 866k) = 10 pF\
+**CFF (aka C3):** 1 / (2π × fs/20 × R1) = 1 / (2π × 360kHz/20 × 866k) = 10 pF
 
 ## Acknowledgements
 
