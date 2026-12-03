@@ -1,0 +1,16 @@
+# Altium generated / backup files
+History/
+Project Logs for*/
+Project Outputs for*/
+__Previews/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.$$$
+*.~*
+~$*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
