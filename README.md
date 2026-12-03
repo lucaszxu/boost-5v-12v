@@ -11,8 +11,6 @@ Schematic: [docs/schematic.pdf](docs/schematic.pdf)
 ## Design
 
 - **Controller:** TPS61040DBVR [(Link)](https://www.ti.com/lit/ds/symlink/tps61041.pdf)
-
-The following are found using formulas from the TI datasheet (based on desired V in / V out):
 - **Output voltage:** ≈ **11.91 V**
 - **Switching frequency:** ≈ 650 kHz max, ≈ 360 kHz at 50 mA
 - **Max load:** ≈ 75 mA worst case
@@ -43,6 +41,8 @@ Calculations are listed under "Calculations," below
 - GND pours directly connect to all vias and use thermal reliefs for pads
 
 ## Calculations
+
+- Formulas are from the TI datasheet
 
 Chose **R2** = 100k off of datasheet guideline R2 < 200k\
 To find **R1**: Vout = 1.233V * (1 + R1/R2) --> R1 = (12V/1.233V - 1) × 100k = 873k ≈ 866k (standard resistor value)
